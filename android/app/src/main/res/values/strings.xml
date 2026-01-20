@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Ecosinuestra</string>
-    <string name="title_activity_main">Ecosinuestra</string>
-    <string name="package_name">com.ecosinuestra.app</string>
-    <string name="custom_url_scheme">com.ecosinuestra.app</string>
-</resources>
