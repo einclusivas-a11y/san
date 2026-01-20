@@ -1,0 +1,8 @@
+
+{
+  "name": "Ecosinuestra - Red de Crédito Mutuo",
+  "description": "Una plataforma comunitaria para el intercambio de servicios y bienes basada en crédito mutuo, con asistente de voz inteligente integrado.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
